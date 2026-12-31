@@ -1,6 +1,6 @@
 name: text_scale_guard
 description: "Protect Flutter layouts at 130-200 percent text scaling with adaptive spacing, stacking decisions, and a safe text-scale guard widget."
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/romaan-khan/text_scale_guard
 repository: https://github.com/romaan-khan/text_scale_guard
 issue_tracker: https://github.com/romaan-khan/text_scale_guard/issues
@@ -8,8 +8,9 @@ environment:
   sdk: '>=3.0.0 <4.0.0'
   flutter: '>=3.10.0'
 topics:
-  - ui
   - accessibility
+  - ui
+  - widgets
 dependencies:
   flutter:
     sdk: flutter
